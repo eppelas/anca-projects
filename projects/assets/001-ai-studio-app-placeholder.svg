@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">AI Studio project screenshot pending</title>
+  <desc id="desc">A dark editorial placeholder for the first AI Studio project card.</desc>
+  <defs>
+    <radialGradient id="redGlow" cx="32%" cy="24%" r="62%">
+      <stop offset="0" stop-color="#ff4d4d" stop-opacity=".34"/>
+      <stop offset=".42" stop-color="#ff4d4d" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#050505" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueGlow" cx="82%" cy="72%" r="48%">
+      <stop offset="0" stop-color="#4d79ff" stop-opacity=".22"/>
+      <stop offset=".56" stop-color="#4d79ff" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#050505" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#1b1b1b" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#080808" stop-opacity=".92"/>
+    </linearGradient>
+    <filter id="softBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="#050505"/>
+  <rect width="1600" height="1000" fill="url(#redGlow)"/>
+  <rect width="1600" height="1000" fill="url(#blueGlow)"/>
+  <g opacity=".35">
+    <path d="M230 160h1140M170 260h1260M120 360h1360M90 460h1420M110 560h1380M150 660h1300M210 760h1180" stroke="#fff" stroke-opacity=".08"/>
+    <path d="M310 110v790M510 90v820M710 120v760M910 90v820M1110 120v760M1310 110v790" stroke="#fff" stroke-opacity=".05"/>
+  </g>
+  <g filter="url(#softBlur)" opacity=".65">
+    <ellipse cx="802" cy="520" rx="215" ry="310" fill="#fff" fill-opacity=".10"/>
+    <ellipse cx="816" cy="514" rx="95" ry="230" fill="#050505"/>
+  </g>
+  <g fill="#fff" opacity=".82">
+    <circle cx="485" cy="315" r="2.2"/>
+    <circle cx="548" cy="502" r="1.5"/>
+    <circle cx="1010" cy="264" r="1.9"/>
+    <circle cx="1128" cy="622" r="2.6"/>
+    <circle cx="390" cy="706" r="1.8"/>
+    <circle cx="1215" cy="418" r="1.4"/>
+    <circle cx="722" cy="216" r="2.3"/>
+    <circle cx="885" cy="758" r="1.7"/>
+  </g>
+  <rect x="260" y="220" width="1080" height="560" rx="34" fill="url(#panel)" stroke="#fff" stroke-opacity=".10"/>
+  <rect x="315" y="280" width="970" height="54" rx="18" fill="#fff" fill-opacity=".06"/>
+  <circle cx="352" cy="307" r="7" fill="#ff4d4d"/>
+  <circle cx="382" cy="307" r="7" fill="#fff" fill-opacity=".28"/>
+  <circle cx="412" cy="307" r="7" fill="#4d79ff" fill-opacity=".75"/>
+  <rect x="315" y="390" width="330" height="38" rx="10" fill="#fff" fill-opacity=".12"/>
+  <rect x="315" y="454" width="560" height="18" rx="9" fill="#fff" fill-opacity=".14"/>
+  <rect x="315" y="495" width="455" height="18" rx="9" fill="#fff" fill-opacity=".08"/>
+  <rect x="315" y="600" width="210" height="46" rx="23" fill="#ff4d4d" fill-opacity=".72"/>
+  <rect x="905" y="388" width="270" height="230" rx="26" fill="#050505" stroke="#fff" stroke-opacity=".08"/>
+  <path d="M970 500c58-96 113-96 165 0-50 99-105 99-165 0Z" fill="#ff4d4d" fill-opacity=".26"/>
+  <circle cx="1052" cy="500" r="38" fill="#fff" fill-opacity=".78"/>
+  <circle cx="1052" cy="500" r="16" fill="#050505"/>
+  <text x="315" y="715" fill="#ff4d4d" font-family="JetBrains Mono, monospace" font-size="24" letter-spacing="5">001 / AI STUDIO ARTIFACT</text>
+  <text x="315" y="755" fill="#fff" fill-opacity=".58" font-family="JetBrains Mono, monospace" font-size="18" letter-spacing="3">SCREENSHOT SLOT READY</text>
+</svg>

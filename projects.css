@@ -1,0 +1,211 @@
+.projects-shell {
+  padding-top: 4rem;
+}
+
+.top-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 4rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.top-nav a {
+  color: var(--text-muted);
+  text-decoration: none;
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  padding: 0.55rem 0.8rem;
+  background: rgba(255, 255, 255, 0.03);
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.top-nav a:hover,
+.top-nav a[aria-current="page"] {
+  color: var(--text-main);
+  border-color: rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.project-description {
+  max-width: 760px;
+}
+
+.project-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr));
+}
+
+.project-card {
+  min-height: 100%;
+  width: 100%;
+  max-width: 100%;
+}
+
+.preview-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+  color: inherit;
+}
+
+.project-preview img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.92;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.project-card.has-gallery .project-preview {
+  aspect-ratio: 16 / 9;
+  background: #f5f5f5;
+}
+
+.project-card.has-gallery .project-preview img {
+  object-fit: contain;
+  background: #f5f5f5;
+}
+
+.project-card:hover .project-preview img {
+  opacity: 1;
+  transform: scale(1.025);
+}
+
+.gallery-controls {
+  position: absolute;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  left: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  pointer-events: none;
+}
+
+.gallery-controls[hidden] {
+  display: none;
+}
+
+.gallery-btn,
+.gallery-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.15rem;
+  height: 2.15rem;
+  color: var(--text-main);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  line-height: 1;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  background: rgba(5, 5, 5, 0.72);
+  backdrop-filter: var(--glass);
+  -webkit-backdrop-filter: var(--glass);
+}
+
+.gallery-btn {
+  cursor: pointer;
+  pointer-events: auto;
+  transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+}
+
+.gallery-btn:hover {
+  border-color: rgba(255, 77, 77, 0.65);
+  background: rgba(255, 77, 77, 0.18);
+  transform: translateY(-1px);
+}
+
+.gallery-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.gallery-count {
+  min-width: 3.35rem;
+  padding: 0 0.6rem;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+.project-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.35rem;
+  color: var(--text-main);
+  text-decoration: none;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 0.55rem 0.8rem;
+  background: rgba(255, 255, 255, 0.04);
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.project-action:hover {
+  border-color: rgba(255, 77, 77, 0.55);
+  background: rgba(255, 77, 77, 0.12);
+}
+
+.status-tag {
+  color: var(--text-muted);
+}
+
+.project-card .title {
+  white-space: normal;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.empty-state {
+  padding: 5rem 2rem;
+  color: var(--text-muted);
+  text-align: center;
+  border: 1px dashed var(--card-border);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+@media (max-width: 768px) {
+  .projects-shell {
+    padding-top: 3rem;
+  }
+
+  .deco-labels {
+    display: none;
+  }
+
+  .top-nav {
+    margin-bottom: 3rem;
+  }
+
+  .project-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .project-actions {
+    flex-direction: column;
+  }
+
+  .project-action {
+    justify-content: center;
+    width: 100%;
+  }
+}
